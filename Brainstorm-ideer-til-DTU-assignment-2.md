@@ -1,6 +1,9 @@
 Tomhed
+
 Hvilken virkelighed skaber vi? 
+
 Hvad er der data på?
+
 Data uden referencepunkter - er det muligt? (nej)
 
 PhD ansøgning
